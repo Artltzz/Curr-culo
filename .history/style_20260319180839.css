@@ -1,0 +1,82 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+/* Container central */
+body {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Nome */
+h1 {
+    text-align: center;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #222;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-left: 4px solid #444;
+    padding-left: 10px;
+}
+
+
+hr {
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+}
+
+
+p {
+    margin-bottom: 10px;
+}
+
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+
+strong {
+    color: #000;
+}
+
+/* Contato */
+ul:first-of-type,
+ul:nth-of-type(2) {
+    list-style: none;
+    text-align: center;
+}
+
+/* Pequeno efeito ao passar o mouse */
+li:hover {
+    color: #555;
+    transition: 0.3s;
+}
